@@ -1,7 +1,6 @@
 
 public class QuestionDisplay {
 
-    // Stores five questions
     String[] questions = {
         "Which language is used for Android development?",
         "Who developed Java?",
@@ -10,7 +9,6 @@ public class QuestionDisplay {
         "Which keyword is used to create an object in Java?"
     };
 
-    // Stores four options for each question
     String[][] options = {
         {"Java", "HTML", "CSS", "SQL"},
         {"James Gosling", "Dennis Ritchie", "Bjarne Stroustrup", "Guido"},
@@ -19,20 +17,30 @@ public class QuestionDisplay {
         {"class", "static", "new", "void"}
     };
 
-    // Stores correct answer indexes
     int[] correctAnswers = {0, 0, 2, 1, 2};
 
-    // Displays questions one by one
     public void displayQuestions() {
 
-        for (int i = 0; i < questions.length; i++) {
+        int totalQuestions = questions.length;
 
-            System.out.println("\nQuestion " + (i + 1));
+        System.out.println("ONLINE EXAMINATION");
+        System.out.println("Total Questions: " + totalQuestions);
+
+        for (int i = 0; i < totalQuestions; i++) {
+
+            System.out.println("\nQuestion " + (i + 1)
+                    + " of " + totalQuestions);
+
             System.out.println(questions[i]);
 
             for (int j = 0; j < 4; j++) {
-                System.out.println((char)('A' + j) + ". " + options[i][j]);
+                System.out.println((char) ('A' + j)
+                        + ". " + options[i][j]);
             }
         }
+
+        System.out.println("\nAll questions displayed successfully!");
+        System.out.println("End of Question Display.");
     }
 }
+
